@@ -1,0 +1,13 @@
+Version: '2.3'
+Cluster: dorca.dev
+description: Minimal Docker demo
+Resources:
+  docker-hello:
+    type: docker
+    source: ./
+    dockerFile: ./Dockerfile
+    httpPort: 8080
+    region: HEL
+    size: sm
+    healthCheck:
+      path: /health
